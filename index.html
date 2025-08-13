@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="src/output.css">
+</head>
+<body class="min-h-screen bg-slate-100 text-slate-900 antialiased flex items-center justify-center p-4">
+   
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tailwind Calculator</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 flex items-center justify-center min-h-screen">
+
+  <div class="w-full max-w-sm">
+    <div class="bg-white shadow-xl rounded-2xl overflow-hidden ring-1 ring-slate-200">
+      
+      <!-- Header -->
+      <div class="px-5 py-3 bg-slate-50 flex items-center justify-center">
+        <h1 class="text-lg font-semibold">Calculator</h1>
+      </div>
+
+      <!-- Display -->
+      <div class="px-6 py-4 bg-white input" >
+        <input id="input" 
+               class="w-full h-14 bg-gray-200 text-right px-3 text-2xl font-semibold rounded-md focus:outline-none" 
+               type="text" readonly>
+      </div>
+
+      <!-- Buttons -->
+      <div class="grid grid-cols-4 gap-3 p-4 allBtn ">
+        <button onclick="
+        currentValue = ''
+            display.value =currentValue" >C</button>
+
+        <button onclick="
+        currentValue +='1';
+        display.value = currentValue;" >1</button>
+
+        <button onclick="
+        currentValue +='2';
+        display.value = currentValue;" >2</button>
+
+        <button onclick="
+        currentValue +='3';
+        display.value = currentValue;"  >3</button>
+
+        <button onclick="
+        currentValue +='4';
+        display.value = currentValue;" >4</button>
+
+        <button onclick="
+        currentValue +='5';
+        display.value = currentValue;"  >5</button>
+
+        <button onclick="
+        currentValue +='6';
+        display.value = currentValue;" >6</button>
+
+        <button onclick="
+        currentValue +='7';
+        display.value = currentValue;" >7</button>
+
+        <button onclick="
+        currentValue +='8';
+        display.value = currentValue;" >8</button>
+
+
+        <button onclick="
+        currentValue +='9';
+        display.value = currentValue;"  >9</button>
+
+        <button onclick="
+        currentValue +='0';
+        display.value = currentValue;" >0</button>
+
+        <button onclick="
+        currentValue +='+';
+        display.value = currentValue;" >+</button>
+
+        <button onclick="
+        currentValue +='-';
+        display.value = currentValue;" >-</button>
+
+        <button onclick="
+        currentValue +='.';
+        display.value = currentValue;"  >.</button>
+
+        <button onclick="
+        currentValue +='*';
+        display.value = currentValue;" >*</button>
+
+        <button onclick="
+        currentValue +='/';
+        display.value = currentValue;" >/</button>
+
+        <button onclick="
+        currentValue = eval(currentValue);
+        display.value = currentValue;" >=</button>
+
+      </div>
+    </div>
+  </div>
+
+<script>
+    let currentValue = "";
+    let display = document.getElementById("input");
+</script>
+
+        
+        
+</body>
+</html>
